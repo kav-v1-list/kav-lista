@@ -24,3 +24,5 @@ com.hyperclean.ai  # HyperClean AI
 ai.storage.cleaner.app  # Ai Cleaner
 com.anti.virus.security  # Super Antivirus
 com.piriform.ccleaner  # CCleaner
+smart.cleaner.clean.master.booster.free  # Cleaner
+com.clean.easycleaner.free.apps  # Limpieza Fácil
