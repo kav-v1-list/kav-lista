@@ -31,3 +31,5 @@ com.aicleaner.phone.storagecleanup  # Cleaner
 ai.junk.cleaner  # Más limpio
 filerecovery.photosrecovery.allrecovery  # Recuperación de Archivos - All Recovery
 com.pp.pdfviewer  # Visor de PDF
+com.antivirus  # AVG AntiVirus
+myfiles.filemanager.fileexplorer.cleaner  # Limpiador de teléfonos
