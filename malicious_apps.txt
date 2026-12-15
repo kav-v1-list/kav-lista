@@ -20,4 +20,3 @@ og.crp.cln.zda           # Carpet Clean
 syn.clean.cool.zbc       # Cool Clean
 in.memory.sys.clean      # Strong Clean
 org.ssl.wind.clean       # Meteor Clean
-com.urbanvpn.android  # Urban VPN
