@@ -1,0 +1,22 @@
+# Lista de apps maliciosas de KAV (KillAllViruses).
+#
+# Un identificador por línea. Lo que va detrás de # es un comentario.
+# La lista que usan los teléfonos es la de GitHub: https://github.com/kav-v1-list/kav-lista
+# Dentro de la app va una copia para cuando aún no hay internet.
+
+# Familia HiddenAds: falsos limpiadores que muestran anuncios sin parar.
+# Fuente: McAfee Mobile Research, julio de 2022
+# https://www.mcafee.com/blogs/other-blogs/mcafee-labs/new-hiddenads-malware-that-runs-automatically-and-hides-on-google-play-1m-users-affected/
+cn.junk.clean.plp        # Junk Cleaner
+com.easy.clean.ipz       # EasyCleaner
+com.power.doctor.mnb     # Power Doctor
+com.super.clean.zaz      # Super Clean
+org.stemp.fll.clean      # Full Clean
+com.fingertip.clean.cvb  # Fingertip Cleaner
+org.qck.cle.oyo          # Quick Cleaner
+org.clean.sys.lunch      # Keep Clean
+in.phone.clean.www       # Windy Clean
+og.crp.cln.zda           # Carpet Clean
+syn.clean.cool.zbc       # Cool Clean
+in.memory.sys.clean      # Strong Clean
+org.ssl.wind.clean       # Meteor Clean
