@@ -23,3 +23,4 @@ org.ssl.wind.clean       # Meteor Clean
 com.hyperclean.ai  # HyperClean AI
 ai.storage.cleaner.app  # Ai Cleaner
 com.anti.virus.security  # Super Antivirus
+com.piriform.ccleaner  # CCleaner
